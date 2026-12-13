@@ -1,65 +1,39 @@
 <div align="center">
 
-# 👋 Hi, I'm Soham Kulkarni
+# Soham Kulkarni
 
-### Software Engineer  • Full Stack Developer
+**Software Engineer at BNP Paribas, Mumbai.**
+Java and Spring Boot backends, with GenAI on top.
 
-Building scalable backend systems, production-grade AI applications, and intelligent multi-agent platforms.
-
-<p align="center">
-  <a href="https://github.com/sohamsk13"><img src="https://img.shields.io/badge/GitHub-sohamsk13-181717?style=for-the-badge&logo=github"></a>
-  <a href="https://linkedin.com/in/soham-kulkarni-63b6b3250"><img src="https://img.shields.io/badge/LinkedIn-Soham%20Kulkarni-0A66C2?style=for-the-badge&logo=linkedin"></a>
-  <a href="mailto:sohamkulkarni1340@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"></a>
-</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Software+Engineer;AI+Engineer;Spring+Boot+Developer;FastAPI+Developer;Agentic+AI+Builder;Open+Source+Contributor"/>
+[LinkedIn](https://linkedin.com/in/soham-kulkarni-63b6b3250) · [Email](mailto:sohamkulkarni1340@gmail.com)
 
 </div>
 
 ---
 
-# 🚀 About Me
+## What I'm building
 
-I'm a **Software Engineer at BNP Paribas** passionate about building distributed backend systems, cloud-native applications, and production-grade AI platforms.
+### [ledgerline](https://github.com/sohamsk13/ledgerline) ![ci](https://github.com/sohamsk13/ledgerline/actions/workflows/ci.yml/badge.svg)
+A double-entry payments ledger in Java 21 and Spring Boot. Idempotent transfers, row-level locking so two spends cannot both pass the funds check, and a transactional outbox so a committed transfer never loses its event. Money is `long` minor units, never floating point.
+`Java 21 · Spring Boot 3 · PostgreSQL · Flyway · Testcontainers`
 
-- 💼 Software Engineer @ BNP Paribas
-- ⚡ Spring Boot | FastAPI | React | Node.js | Next.js
--  Langchain 
-- ☁️ AWS • Docker • Kubernetes
-- 🧠 500+ DSA Problems Solved
-- 🌍 Open Source Contributor
+### [SpendGuard](https://github.com/sohamsk13/spendguard) · [live demo](https://spendguard-web-sk13.onrender.com)
+AI expense review. A receipt is read, checked against company policy, scanned for duplicates, edits and split bills, and only the risky claims reach a human, with the clause that flagged them.
+`NestJS · FastAPI · React · PostgreSQL · Redis`
 
----
+### [Showly](https://github.com/sohamsk13/showly)
+BookMyShow-style ticketing. Live seat maps, 10-minute holds, and inventory that cannot be double-booked: twenty threads race for one seat, one wins, nineteen get a 409.
+`Spring Boot · React · TypeScript · PostgreSQL`
 
-# 📊 Impact
+## At work
 
-| Metric | Achievement |
-|---------|-------------|
-| 👥 Users Served | 10K+ |
-| 🤖 Automation | 80% Workflow Automation |
-| 💻 DSA | 500+ Problems Solved |
-| 🏆 Hackathons | BNP Paribas best Performance |
+At BNP Paribas I build **Replay Analysis**, a GenAI tool that reads logs and diffs, explains the discrepancy and drafts the incident report. It cut investigation time by roughly 70%, and I presented it to 15+ managers and VPs.
 
----
+## Open source
 
-# 🛠 Tech Stack
+- [excalidraw/excalidraw #9715](https://github.com/excalidraw/excalidraw/pull/9715) - merged: stop a toast re-render from resetting its own timeout.
+- [forem/forem #21742](https://github.com/forem/forem/pull/21742) - merged: show the current time and timezone when scheduling a post.
 
-```text
-Languages: Java • Python • TypeScript • JavaScript • SQL
-Backend: Spring Boot • FastAPI • Node.js • Express
-Frontend: React • Next.js • Tailwind CSS
-AI: LangChain • LangGraph • CrewAI • RAG • Vector DB
-Cloud: AWS • Docker • Kubernetes
-Database: PostgreSQL • MongoDB • Redis • MySQL
-```
+## Tools I reach for
 
-
-
-
-
-
-# 🤝 Let's Connect
-
-⭐ If you like my work, consider following me and starring my repositories!
-
-> "Building software that scales. Designing AI that thinks. Solving problems that matter."
+`Java` `Spring Boot` `PostgreSQL` `Python` `FastAPI` `TypeScript` `React` `LangChain` `LangGraph` `Docker` `GitHub Actions`
