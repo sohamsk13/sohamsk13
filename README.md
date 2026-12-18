@@ -2,7 +2,7 @@
 
 Software Engineer at BNP Paribas.
 
-I build software end to end: backend services and the data model behind them, the interface people actually use, and increasingly the AI that sits inside it. Three things I've shipped are below, one for each of those.
+I build software end to end: backend services and the data model behind them, the interface people actually use, and increasingly the AI that sits inside it. Four things I've shipped are below, one for each of those.
 
 LinkedIn: https://linkedin.com/in/soham-kulkarni-63b6b3250
 
@@ -22,6 +22,11 @@ NestJS, FastAPI, React, PostgreSQL, Redis.
 Spring Boot, React, TypeScript, PostgreSQL.
 
 <img src="https://raw.githubusercontent.com/sohamsk13/showly/main/screenshots/01-city-picker.png" alt="Showly seat map" width="720">
+
+**Recruitment AI** - agentic recruiting screener where every claim is cited. A job description and a stack of CVs go in, claims are extracted per candidate, the score is computed from those claims alone, and a citation guard drops any claim it cannot trace back to the document.
+TypeScript, Fastify, React, Python, FastAPI, PostgreSQL, pgvector.
+
+<img src="https://raw.githubusercontent.com/sohamsk13/recruitment-ai/main/docs/screenshots/ui/01-dashboard.png" alt="Recruitment AI recruiter dashboard" width="720">
 
 ## At work
 
