@@ -11,11 +11,17 @@ LinkedIn: https://linkedin.com/in/soham-kulkarni-63b6b3250
 **ledgerline** - a double-entry payments ledger in Java 21 and Spring Boot. Idempotent transfers, row-level locking so two spends cannot both pass the funds check, and a transactional outbox so a committed transfer never loses its event. Money is held in minor units, never floating point.
 Java 21, Spring Boot 3, PostgreSQL, Flyway, Testcontainers, GitHub Actions.
 
+<img src="https://raw.githubusercontent.com/sohamsk13/ledgerline/main/docs/console.png" alt="ledgerline console: balances, the account directory and the reconciliation check" width="720">
+
 **SpendGuard** - AI expense review. A receipt is read, checked against company policy, scanned for duplicates, edits and split bills, and only the risky claims reach a human, with the clause that flagged them.
 NestJS, FastAPI, React, PostgreSQL, Redis.
 
+<img src="https://raw.githubusercontent.com/sohamsk13/spendguard/main/docs/dashboard.png" alt="SpendGuard dashboard" width="720">
+
 **Showly** - BookMyShow-style ticketing, front to back. Live seat maps, timed seat holds, and inventory that cannot be double-booked under concurrency.
 Spring Boot, React, TypeScript, PostgreSQL.
+
+<img src="https://raw.githubusercontent.com/sohamsk13/showly/main/screenshots/01-city-picker.png" alt="Showly seat map" width="720">
 
 ## At work
 
